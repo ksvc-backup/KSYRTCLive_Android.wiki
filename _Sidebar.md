@@ -5,6 +5,4 @@
 
 * [[连麦状态事件回调|callback]]
 
-* [[Demo|Demo]]
-
 * [[主播和辅播|role]]
