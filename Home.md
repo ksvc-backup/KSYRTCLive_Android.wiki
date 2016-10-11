@@ -50,10 +50,10 @@ mStreamer.startCall(remoteID)；
 ### 3.1：配置音视频参数（参看2.1）
 ### 3.2：incoming回调
 ```
-    @Override
-    public void onIncomingCall(String remoteURI) {
+@Override
+public void onIncomingCall(String remoteURI) {
 
-    }
+}
 ```
 
 ### 3.3：应答呼叫
@@ -68,10 +68,10 @@ mStreamer.rejectCall();
 ## 4：连麦建立
 ### 4.1：连麦建立成功
 ```
-    @Override
-    public void onCallStart(int status) {
+@Override
+public void onCallStart(int status) {
 
-    }
+}
 ```
 ## 5：连麦断开
 ### 5.1：断开
@@ -80,10 +80,10 @@ mStreamer.stopCall();
 ```
 ### 5.2：连接断开回调
 ```
- @Override
-    public void onCallStop(int status) {
+@Override
+public void onCallStop(int status) {
 
-    }
+}
 ```
 ## 6：反注册
 ### 6.1:发起
@@ -92,9 +92,9 @@ mStreamer.unregisterRTC();
 ```
 ### 6.2:反注册回调
 ```
-    @Override
-    public void onUnregister(int status) {
+@Override
+public void onUnregister(int status) {
 
-    }
+}
 ```
 
