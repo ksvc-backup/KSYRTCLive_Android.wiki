@@ -27,6 +27,8 @@ mStreamerBuilder.setRTCAuthURI(RTC_AUTH_URI)
     .setRTCPipHeight(0.4f) //设置小画面的相对高度 
     .setRTCFps(15) //设置连麦的视频帧率
     .setRTCVideoBitrate(256); //设置连麦的视频码率，单位为kbps
+    .setEnableTLS(true); //是否打开TLS加密传输，由于用户环境可能存在防火墙等，建议打开
+
 mStreamer.updateConfig(mStreamerBuilder);
 ```
 ### 1.3发起注册
@@ -37,13 +39,13 @@ mStreamer.registerRTC();
 ```
 mStreamer.registerRTCEventListener(this);
 ```
-## 2:发起呼叫（主播测）
+## 2:发起呼叫（主播侧）
 ### 2.1：发起呼叫
 NOTE:远端id的获取，需要客户自己保证，SDK不获取。
 ```
 mStreamer.startCall(remoteID)
 ```
-## 3：应答呼叫（辅播测）
+## 3：应答呼叫（辅播侧）
 ### 3.1：配置音视频参数（参看2.1）
 ### 3.2：incoming回调
 ```
