@@ -13,7 +13,7 @@ A和B显示画面一致：大窗主播（A）视频和小窗辅播（B）视频�
 当前支持一对一连麦，一对多连麦处于开发中。
 ##1：鉴权
 ### 1.1配置鉴权参数
-具体参见[鉴权逻辑]（https://github.com/ksvc/KSYStreamer_Android/wiki/%E8%BF%9E%E9%BA%A6%E9%89%B4%E6%9D%83)      
+具体参见[鉴权逻辑]（https://github.com/ksvc/KSYRTCLive_Android/wiki/auth)      
 ### 1.2配置其它参数 
 ```
 KSYStreamerConfig mStreamerBuilder = mStreamer.getConfig();
