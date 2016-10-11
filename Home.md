@@ -43,7 +43,7 @@ mStreamer.registerRTCEventListener(this);
 ### 2.1：发起呼叫
 NOTE:远端id的获取，需要客户自己保证，SDK不获取。
 ```
-mStreamer.startCall(remoteID)
+mStreamer.startCall(remoteID)；
 ```
 ## 3：应答呼叫（辅播侧）
 ### 3.1：配置音视频参数（参看2.1）
