@@ -3,7 +3,7 @@
 
 |       数值      |       含义      |     msg1      |
 |:----------:|-------------------|-------------------|
-|100|Trying, in calling, no response yet|N/A|
+|100|Trying, in calling, no response yet|中间状态，无需处理|
 |180|Ringing, in calling, destination user received INVITE|中间状态，无需处理|
 |200|OK, everything go well|成功|
 |400|Bad request. The request is illegal.|失败|
