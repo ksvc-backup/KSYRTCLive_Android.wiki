@@ -1,7 +1,7 @@
 ### 1.1配置鉴权参数
 ```    
-String RTC_AUTH_URI = "http://rtc.vcloud.ks-live.com:6000";
-//设置鉴权信息,域名＋鉴权串形式，域名使用rtc.vcloud.ks-live.com:6000/auth，鉴权串请客户在自己的appserver生成。
+String RTC_AUTH_URI = "https://rtc.vcloud.ks-live.com:6001";
+//设置鉴权信息,域名＋鉴权串形式，域名使用rtc.vcloud.ks-live.com:6001/auth，鉴权串请客户在自己的appserver生成。
 String authString = "accesskey=D8uDWZ88ZK8/eZHmRm&expire=1470212584&nonce=wybR8MEyhOpALCGh7xg17R5ejDrtk0&public=0&uniqname=apptest&signature=uFByPHHUKbszXR2t5NAuoUgTw%3D&uid＝1000";   
 String RTC_UINIQUE_NAME = "apptest";    
  KSYStreamerConfig mStreamerBuilder = mStreamer.getConfig();   
