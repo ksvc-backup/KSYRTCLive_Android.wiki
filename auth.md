@@ -4,11 +4,9 @@ String RTC_AUTH_URI = "https://rtc.vcloud.ks-live.com:6001";
 //设置鉴权信息,域名＋鉴权串形式，域名使用rtc.vcloud.ks-live.com:6001/auth，鉴权串请客户在自己的appserver生成。
 String authString = "accesskey=D8uDWZ88ZK8/eZHmRm&expire=1470212584&nonce=wybR8MEyhOpALCGh7xg17R5ejDrtk0&public=0&uniqname=apptest&signature=uFByPHHUKbszXR2t5NAuoUgTw%3D&uid＝1000";   
 String RTC_UINIQUE_NAME = "apptest";    
- KSYStreamerConfig mStreamerBuilder = mStreamer.getConfig();   
- mStreamerBuilder.setRTCAuthURI(RTC_AUTH_URI).   
-setRTCAuthString(authString).
-setRTCUniqueName(RTC_UINIQUE_NAME);//设定公司后缀      
-mStreamer.updateConfig(mStreamerBuilder);
+mStreamer.getRtcClient().setRTCAuthInfo(RTC_AUTH_URI, authString,
+                mRTCLocalURIEditText.getText().toString());
+mStreamer.getRtcClient().setRTCUniqueName(RTC_UINIQUE_NAME);
 ```
 ### 1.2鉴权信息参数说明：
 ```
@@ -31,6 +29,5 @@ stringToSign = "GET\n" + str(expiretime) + "\n"
 strResource = "nonce=" + nonce + "&uid=" + uid + "&uniqname=" + UNIQNAME
 stringToSign = stringToSign + strResource
 ```
-
 
 
