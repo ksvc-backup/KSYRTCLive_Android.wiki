@@ -95,7 +95,8 @@ mStreamer.answerCall();
 mStreamer.rejectCall();
 ```
 ## 4：连麦建立
-### 4.1：连麦建立成功，RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_STARTED
+### 4.1：连麦建立成功，`RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_STARTED`
+### 4.2：连麦建立成功后，需要主动调用`mStreamer.startRTC()`连同视频和音频
 ```
     private RTCClient.RTCEventChangedListener mRTCEventListener = new RTCClient.RTCEventChangedListener() {
         @Override
@@ -131,11 +132,24 @@ mStreamer.rejectCall();
 mStreamer.stopCall();
 ```
 ### 5.2：连接断开回调
-RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_STOPPED
+* 收到回调RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_STOPPED
+* 在连麦断开的回调中需要主动调用`mStreamer.stopRTC()`恢复正常的音频和视频  
+
+### 5.3：连接异常断开回调 
+* 收到回调RTCClient.RTC_ERROR_SERVER_ERROR或者RTCClient.RTC_ERROR_CONNECT_FAIL
+* 在连麦异常断开的回调中需要主动调用`mStreamer.stopRTC()`恢复正常的音频和视频  
+
 ## 6：反注册
 ### 6.1:发起
 ```
 mStreamer.unregisterRTC();
 ```
 ### 6.2:反注册回调
-RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_UNREGISTED
+* RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_UNREGISTED
+* 如果是在连麦状态进行的反注册，在收到回调后，需要主动调用`mStreamer.stopRTC()`恢复音视频
+```
+        if (mIsConnected) {
+            mStreamer.stopRTC();
+            mIsConnected = false;
+        }
+```
