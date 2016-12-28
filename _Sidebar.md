@@ -12,3 +12,4 @@
 * [[错误码|error_code]]
 
 * [[异常处理|exception]]
+* [[大小窗设置|switch_main_sub_screen]]
