@@ -53,8 +53,9 @@
 
 ###4 集成代码解析（连麦）（点了star的可以看）
 这里只介绍连麦，推流相关，请移步[KSYStreamer](https://github.com/ksvc/KSYStreamer_Android/wiki)  
+![使用流程图](wiki/images/lianmai.jpg)
 
-##1 快速集成
+##1 快速集成  
 vRTC1.5.1版本以后，提供连麦单独的jar和so，并且通过jcenter方式来集成推流库，具体如下：  
 ### 1.1 集成连麦库：  
 工程目录中libs下面的文件copy到目标工程中，文件介绍： 
