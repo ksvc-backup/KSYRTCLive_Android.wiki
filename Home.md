@@ -218,5 +218,5 @@ mStreamer.stopCall();
 ```
 mStreamer.unregisterRTC();
 ```
-### 6.2:反注册回调
+### 4.4.2:反注册回调
 * RTCClient.RTCEventChangedListener的RTCClient.RTC_EVENT_UNREGISTED
