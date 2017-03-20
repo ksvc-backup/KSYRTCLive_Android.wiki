@@ -64,7 +64,7 @@ vRTC1.5.1版本以后，提供连麦单独的jar和so，并且通过jcenter方�
 * libs/libjingle_peerconnection_java.jar: 连麦SDK依赖 jar包  
 
 ### 1.2 集成推流库：  
-需要在build.gradel中添加center依赖，并dependencies版本：  
+需要在build.gradel中添加jcenter依赖，并dependencies版本：  
 ```java
 //添加jcener依赖
 allprojects {
