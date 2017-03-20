@@ -51,11 +51,11 @@
   *  其中一方挂断。
   *  任何一方不在连麦，反注册掉。 
 
-###4 集成代码解析（连麦）（点了star的可以看）
+### 4 集成代码解析（连麦）（点了star的可以看）
 这里只介绍连麦，推流相关，请移步[KSYStreamer](https://github.com/ksvc/KSYStreamer_Android/wiki)  
 ![使用流程图](wiki/images/lianmai.jpg)
 
-##1 快速集成  
+## 1 快速集成  
 vRTC1.5.1版本以后，提供连麦单独的jar和so，并且通过jcenter方式来集成推流库，具体如下：  
 ### 1.1 集成连麦库：  
 工程目录中libs下面的文件copy到目标工程中，文件介绍： 
@@ -85,7 +85,7 @@ dependencies {
     compile 'com.ksyun.media:libksylive-x86:2.2.1'
 }
 ```
-##2 参数配置
+## 2 参数配置
 ### 2.1配置鉴权参数
 具体参见[鉴权逻辑]（https://github.com/ksvc/KSYRTCLive_Android/wiki/auth)      
 ### 2.2配置其它参数 
@@ -110,7 +110,7 @@ mStreamer.getRtcClient().setRTCVideoBitrate(256 * 1024);
 ```
 > vRTC1.5.0版本不支持通过KSYStreamerConfig设置  
 
-##3 连麦  
+## 3 连麦  
 
 ### 3.1通过回调函数监控状态
 ```
